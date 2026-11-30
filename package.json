@@ -1,0 +1,11 @@
+{
+  "name": "budget-variance-explainer",
+  "version": "1.0.0",
+  "description": "Local tool: plan vs actual by cost center and month, signed variance, favorable/adverse direction, and an owner explanation or an open question - never a guessed cause.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

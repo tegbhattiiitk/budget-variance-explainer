@@ -1,0 +1,7 @@
+[
+  { "costCenter": "Marketing", "month": "2026-01", "budget": 100, "actual": 120, "ownerNote": "Ran an extra paid campaign to hit the Q1 pipeline target." },
+  { "costCenter": "Marketing", "month": "2026-02", "budget": 100, "actual": 90, "ownerNote": "" },
+  { "costCenter": "Facilities", "month": "2026-01", "budget": 0, "actual": 500, "ownerNote": "Emergency HVAC repair, unbudgeted." },
+  { "costCenter": "Engineering", "month": "2026-01", "budget": 200, "actual": 200, "ownerNote": "" },
+  { "costCenter": "Sales", "month": "2026-01", "budget": 150, "actual": 130, "ownerNote": "" }
+]
